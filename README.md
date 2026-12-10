@@ -74,20 +74,30 @@ History is maintained for the current browser session.
 ## 3. Project Structure
 
 ```text
-Elevate-Labs/
+Elevate-Labs-intern-Task_1/
+│
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   ├── package-lock.json
+│   └── .env.example
+│
+├── datasets/
+│   └── README.md
+│
+├── screenshots/
+│   ├── homepage.png
+│   ├── voice-studio.png
+│   ├── audio-player.png
+│   ├── features.png
+│   └── responsive-view.png
 │
 ├── index.html
 ├── style.css
 ├── script.js
 ├── favicon.svg
 ├── README.md
-├── .gitignore
-│
-└── backend/
-    ├── server.js
-    ├── package.json
-    ├── .env
-    └── .env.example
+└── .gitignore
 ```
 
 ### File Description
@@ -158,7 +168,7 @@ Install the following:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/TenaliLokesh-tech/Elevate-Labs-intern-Task_1.git
 ```
 
 Navigate into the project:
@@ -289,6 +299,21 @@ Lighthouse test results:
 | SEO | 100 |
 
 Scores may vary depending on the testing environment and device.
+## Application Screenshots
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### AI Voice Studio
+![Voice Studio](screenshots/voice-studio.png)
+
+### Generated Audio Player
+![Audio Player](screenshots/audio-player.png)
+
+### Features
+![Features](screenshots/features.png)
+
+### Responsive Design
+![Responsive View](screenshots/responsive-view.png)
 
 ## 10. Future Scope
 
